@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.5.1](https://github.com/gergo-tar/laravel-plugin-skeleton/compare/v1.5.0...v1.5.1) (2026-12-02)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** update vimeo/psalm requirement ([f1d6a72](https://github.com/gergo-tar/laravel-plugin-skeleton/commit/f1d6a721384ee674c5ba1f4947f5fe1508c9ebc7))
+* **deps-dev:** update vimeo/psalm requirement from ^6.16 to ^6.16 || ^7.0 ([4b18e4d](https://github.com/gergo-tar/laravel-plugin-skeleton/commit/4b18e4d46380a6c0de2e7c6b1abdf72e7a6bb6cd))
+
 ## [1.5.0](https://github.com/gergo-tar/laravel-plugin-skeleton/compare/v1.4.1...v1.5.0) (2026-09-19)
 
 
